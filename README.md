@@ -20,3 +20,5 @@ this also populates the description using the commit messages on the branch.
 
 - make it work for https remote urls
 - make `:PR` work for remotes other than `origin`
+- visual mode to open selected lines
+- fix any `+` in `:PR` args (and from parsed commits) is stripped 
